@@ -4,7 +4,7 @@ import org.testng.annotations.Test;
 
 import Reusable_GenericUtilities.BaseClass;
 
-public class AnnotationPractise10 extends BaseClass {
+public class AnnotationPractise1 extends BaseClass {
 	
 	@Test
 	public void testcase1()
